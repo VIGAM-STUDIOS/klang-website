@@ -5,7 +5,7 @@
 **Product:** KLANG Desktop Application & Online Services  
 **Licensor:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Authorized Merchant of Record:** Dodo Payments Inc.  
-**Official Website:** https://klang-website-expq.vercel.app/  
+**Official Website:** https://klang.vigamai.com/  
 
 ---
 
@@ -179,7 +179,7 @@ For any legal inquiries, compliance questions, or support regarding these Terms:
 **VIGAM Labs**  
 Principal Location: Bengaluru, Karnataka, India  
 General & Support Inquiries: [klang.support@vigamai.com](mailto:klang.support@vigamai.com)  
-Website: [https://klang-website-expq.vercel.app/](https://klang-website-expq.vercel.app/)  
+Website: [https://klang.vigamai.com/](https://klang.vigamai.com/)  
 
 **Merchant of Record (Billing & Taxes):**  
 Dodo Payments Inc.  

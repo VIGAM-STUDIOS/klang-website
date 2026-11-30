@@ -5,7 +5,7 @@
 **Product:** KLANG Desktop Application (Free & Pro Tiers)  
 **Publisher:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Authorized Merchant of Record:** Dodo Payments Inc.  
-**Official Website:** https://klang-website-expq.vercel.app/  
+**Official Website:** https://klang.vigamai.com/  
 
 ---
 
@@ -84,7 +84,7 @@ For any questions regarding this Refund and Cancellation Policy, or for assistan
 **VIGAM Labs**  
 Principal Location: Bengaluru, Karnataka, India  
 Support & Customer Service: [klang.support@vigamai.com](mailto:klang.support@vigamai.com)  
-Website: [https://klang-website-expq.vercel.app/](https://klang-website-expq.vercel.app/)  
+Website: [https://klang.vigamai.com/](https://klang.vigamai.com/)  
 Target Support Response Time: **2 to 4 business days**  
 
 **Merchant of Record (Payment & Billing Support):**  

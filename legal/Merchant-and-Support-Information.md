@@ -5,7 +5,7 @@
 **Entity:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Product:** KLANG  
 **Authorized Merchant of Record:** Dodo Payments Inc.  
-**Official Website:** https://klang-website-expq.vercel.app/  
+**Official Website:** https://klang.vigamai.com/  
 
 ---
 
@@ -17,7 +17,7 @@ This document sets forth the official commercial profile, customer service commi
 * **Software Publisher & Developer:** VIGAM Labs
 * **Principal Location:** Bengaluru, Karnataka, India
 * **Corporate Structure:** Private Software Development Venture
-* **Official Web Domain:** `https://klang-website-expq.vercel.app/`
+* **Official Web Domain:** `https://klang.vigamai.com/`
 * **Authorized Merchant of Record (MoR):** Dodo Payments Inc., 228 Park Ave S, PMB 54407, New York, NY 10003, USA
 
 ---
@@ -82,7 +82,7 @@ KLANG is designed for high-performance audio processing with zero cloud reliance
 
 | Compliance Standard | Published Implementation | Status |
 |---|---|---|
-| **Public Storefront** | Publicly accessible at `https://klang-website-expq.vercel.app/` | **Verified** |
+| **Public Storefront** | Publicly accessible at `https://klang.vigamai.com/` | **Verified** |
 | **Published Contact Channel** | Direct monitored contact channel: `klang.support@vigamai.com` | **Verified** |
 | **Clear Pricing & Terms** | Transparent one-time perpetual pricing ($30 Pro; $24 Early-Bird until Dec 10, 2026) | **Verified** |
 | **Merchant of Record Disclosed**| Dodo Payments Inc. explicitly named on storefront and legal contracts | **Verified** |

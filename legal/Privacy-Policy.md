@@ -5,13 +5,13 @@
 **Product:** KLANG Desktop Application & Online Services  
 **Data Controller:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Authorized Merchant of Record:** Dodo Payments Inc.  
-**Official Website:** https://klang-website-expq.vercel.app/  
+**Official Website:** https://klang.vigamai.com/  
 
 ---
 
 ## 1. COMMITMENT TO PRIVACY AND DATA SOVEREIGNTY
 
-VIGAM Labs ("we", "us", or "our") respects your privacy and is firmly committed to protecting personal data. This Privacy Policy details how personal information is collected, processed, and protected when you visit our website (`https://klang-website-expq.vercel.app/`), purchase a license, or interact with our support services.
+VIGAM Labs ("we", "us", or "our") respects your privacy and is firmly committed to protecting personal data. This Privacy Policy details how personal information is collected, processed, and protected when you visit our website (`https://klang.vigamai.com/`), purchase a license, or interact with our support services.
 
 We have engineered **KLANG** under a strict **local-first, privacy-by-design architecture**. This policy transparently articulates what information leaves your computer, what stays strictly local, and how transactional data is handled by our Merchant of Record.
 
@@ -33,7 +33,7 @@ The KLANG desktop application executes all audio analysis, feature extraction, n
 We collect only the minimal data points necessary to fulfill software orders, deliver customer support, and operate our public website.
 
 ### 3.1 Website Traffic (Vercel Web Analytics)
-When you browse our official website (`https://klang-website-expq.vercel.app/`), we utilize **Vercel Web Analytics** to measure aggregated site visits:
+When you browse our official website (`https://klang.vigamai.com/`), we utilize **Vercel Web Analytics** to measure aggregated site visits:
 * **Privacy Standard:** Vercel Web Analytics does not use cookies, does not log raw personal IP addresses, and does not track users across unrelated websites or sessions.
 * **Data Points Collected:** Aggregated pageviews, general device category (desktop/mobile), browser name, referring URL, and geographic region (country level).
 * **Legal Basis:** Legitimate interests under Art. 6(1)(f) GDPR and Indian IT/DPDP guidelines to ensure site uptime, performance, and bandwidth optimization.
@@ -141,7 +141,7 @@ To exercise any statutory data privacy rights or submit inquiries regarding this
 **VIGAM Labs**  
 Principal Location: Bengaluru, Karnataka, India  
 Privacy Inquiries & Support: [klang.support@vigamai.com](mailto:klang.support@vigamai.com)  
-Website: [https://klang-website-expq.vercel.app/](https://klang-website-expq.vercel.app/)  
+Website: [https://klang.vigamai.com/](https://klang.vigamai.com/)  
 
 **Merchant of Record (Billing & Payment Data):**  
 Dodo Payments Inc.  
