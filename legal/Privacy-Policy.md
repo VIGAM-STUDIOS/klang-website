@@ -42,7 +42,7 @@ When you browse our official website (`https://klang-website-expq.vercel.app/`),
 If you voluntarily submit your email address via our website early-access or waitlist form:
 * **Data Collected:** Email address.
 * **Purpose:** Notifying you regarding software availability, major version releases, or promotional pricing offers.
-* **Legal Basis:** Your explicit consent (Art. 6(1)(a) GDPR). You may withdraw consent and unsubscribe at any time by contacting `klang.help@outlook.com`.
+* **Legal Basis:** Your explicit consent (Art. 6(1)(a) GDPR). You may withdraw consent and unsubscribe at any time by contacting `klang.support@vigamai.com`.
 
 ### 3.3 Commercial Checkout and Billing Information (Dodo Payments Inc.)
 All commercial transactions for KLANG Pro licenses are processed exclusively by our authorized reseller and Merchant of Record, **Dodo Payments Inc.**:
@@ -51,7 +51,7 @@ All commercial transactions for KLANG Pro licenses are processed exclusively by 
 * **Legal Basis:** Contractual necessity (Art. 6(1)(b) GDPR) and legal obligation to comply with global sales tax, VAT, and GST laws (Art. 6(1)(c) GDPR).
 
 ### 3.4 Direct Customer Support Communications
-If you send an inquiry to our support email (`klang.help@outlook.com`):
+If you send an inquiry to our support email (`klang.support@vigamai.com`):
 * **Data Collected:** Your email address, name, order reference number (if applicable), and correspondence history.
 * **Purpose:** Responding to support inquiries, verifying valid single-device licenses, and troubleshooting technical queries.
 * **Legal Basis:** Performance of a contract and legitimate interest in providing effective customer care.
@@ -140,7 +140,7 @@ To exercise any statutory data privacy rights or submit inquiries regarding this
 
 **VIGAM Labs**  
 Principal Location: Bengaluru, Karnataka, India  
-Privacy Inquiries & Support: [klang.help@outlook.com](mailto:klang.help@outlook.com)  
+Privacy Inquiries & Support: [klang.support@vigamai.com](mailto:klang.support@vigamai.com)  
 Website: [https://klang-website-expq.vercel.app/](https://klang-website-expq.vercel.app/)  
 
 **Merchant of Record (Billing & Payment Data):**  

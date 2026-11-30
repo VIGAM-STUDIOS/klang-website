@@ -149,7 +149,7 @@ This Agreement remains effective until terminated. Your rights under this Agreem
 This Agreement and any dispute, controversy, proceedings, or claim of whatever nature arising out of or in any way relating to this Agreement or its formation shall be governed by, construed, and enforced in accordance with the substantive laws of the **Republic of India**, without regard to conflict of law principles or the United Nations Convention on Contracts for the International Sale of Goods (CISG).
 
 ### 12.2 Informal Dispute Resolution
-Prior to initiating any formal legal or arbitral proceedings, the parties agree to engage in good-faith negotiations to resolve any dispute informally for a period of not less than thirty (30) calendar days following written notice sent to `klang.help@outlook.com`.
+Prior to initiating any formal legal or arbitral proceedings, the parties agree to engage in good-faith negotiations to resolve any dispute informally for a period of not less than thirty (30) calendar days following written notice sent to `klang.support@vigamai.com`.
 
 ### 12.3 Binding Arbitration
 In the event that informal resolution fails, any dispute, controversy, or claim arising out of or relating to this Agreement, including its validity, invalidity, breach, or termination, shall be referred to and finally resolved by binding arbitration in accordance with the **Arbitration and Conciliation Act, 1996 of India** (as amended). 
@@ -178,7 +178,7 @@ For any legal inquiries, compliance questions, or support regarding these Terms:
 
 **VIGAM Labs**  
 Principal Location: Bengaluru, Karnataka, India  
-General & Support Inquiries: [klang.help@outlook.com](mailto:klang.help@outlook.com)  
+General & Support Inquiries: [klang.support@vigamai.com](mailto:klang.support@vigamai.com)  
 Website: [https://klang-website-expq.vercel.app/](https://klang-website-expq.vercel.app/)  
 
 **Merchant of Record (Billing & Taxes):**  

@@ -60,7 +60,7 @@ All pricing is published transparently on our official website without hidden su
 
 VIGAM Labs is committed to providing prompt and responsive technical assistance to all evaluated users and verified license holders:
 
-* **Central Customer Support Email:** [klang.help@outlook.com](mailto:klang.help@outlook.com)
+* **Central Customer Support Email:** [klang.support@vigamai.com](mailto:klang.support@vigamai.com)
 * **Scope of Support:** License key activation issues, software installation troubleshooting, feature queries, and technical inquiries.
 * **Support Response Service Level Agreement (SLA):** All incoming support tickets are acknowledged and addressed within **two (2) to four (4) business days** (Monday through Friday, excluding statutory public holidays).
 * **Payment & Invoice Inquiries:** Inquiries regarding credit card charges, tax invoices, or payment methods may also be directed to Dodo Payments at [support@dodopayments.com](mailto:support@dodopayments.com).
@@ -83,7 +83,7 @@ KLANG is designed for high-performance audio processing with zero cloud reliance
 | Compliance Standard | Published Implementation | Status |
 |---|---|---|
 | **Public Storefront** | Publicly accessible at `https://klang-website-expq.vercel.app/` | **Verified** |
-| **Published Contact Channel** | Direct monitored contact channel: `klang.help@outlook.com` | **Verified** |
+| **Published Contact Channel** | Direct monitored contact channel: `klang.support@vigamai.com` | **Verified** |
 | **Clear Pricing & Terms** | Transparent one-time perpetual pricing ($30 Pro; $24 Early-Bird until Dec 10, 2026) | **Verified** |
 | **Merchant of Record Disclosed**| Dodo Payments Inc. explicitly named on storefront and legal contracts | **Verified** |
 | **Terms of Service & EULA** | Legally binding terms governing single-device perpetual license | **Verified** |

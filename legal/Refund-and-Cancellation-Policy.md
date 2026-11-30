@@ -40,12 +40,12 @@ KLANG Pro license keys and installer links are electronically delivered to the e
 
 If you have completed checkout but have not received your license key within two (2) hours:
 1. Check your spam, junk, or promotional email filters;
-2. Contact our support team at [klang.help@outlook.com](mailto:klang.help@outlook.com) with your order transaction ID, date of purchase, and checkout email address.
+2. Contact our support team at [klang.support@vigamai.com](mailto:klang.support@vigamai.com) with your order transaction ID, date of purchase, and checkout email address.
 3. Our team will verify order completion with Dodo Payments and manually re-issue your license key.
 
 ### 3.2 Technical License Activation Remedies
 If an electronically delivered license key is cryptographically corrupted, invalid, or fails to activate the Software on an eligible computer environment meeting our published minimum system requirements (Windows 10/11 64-bit or macOS 14+ Apple Silicon):
-1. You must report the issue to [klang.help@outlook.com](mailto:klang.help@outlook.com) within fourteen (14) calendar days of purchase;
+1. You must report the issue to [klang.support@vigamai.com](mailto:klang.support@vigamai.com) within fourteen (14) calendar days of purchase;
 2. Our engineering team will investigate and provide an active replacement key or technical fix within our standard support response SLA of **2 to 4 business days**;
 3. If VIGAM Labs determines in its sole discretion that a verified technical failure on our licensing server prevents your license from activating, and our team cannot resolve the failure within seven (7) business days, VIGAM Labs will authorize our Merchant of Record to issue a full refund.
 
@@ -69,7 +69,7 @@ All indirect taxes (such as Sales Tax, Goods and Services Tax (GST), or Value Ad
 
 ## 6. DISPUTE RESOLUTION AND CHARGEBACK PROTECTION
 
-We strongly urge customers to contact us directly at [klang.help@outlook.com](mailto:klang.help@outlook.com) prior to initiating any payment dispute or chargeback with their bank, credit card issuer, or PayPal. 
+We strongly urge customers to contact us directly at [klang.support@vigamai.com](mailto:klang.support@vigamai.com) prior to initiating any payment dispute or chargeback with their bank, credit card issuer, or PayPal. 
 
 * Initiating an unsubstantiated chargeback or fraudulent payment dispute without first contacting support constitutes a breach of our Terms of Service.
 * In the event of a disputed or reversed transaction, the associated KLANG Pro license key will be permanently deactivated and blacklisted on our licensing servers.
@@ -83,7 +83,7 @@ For any questions regarding this Refund and Cancellation Policy, or for assistan
 
 **VIGAM Labs**  
 Principal Location: Bengaluru, Karnataka, India  
-Support & Customer Service: [klang.help@outlook.com](mailto:klang.help@outlook.com)  
+Support & Customer Service: [klang.support@vigamai.com](mailto:klang.support@vigamai.com)  
 Website: [https://klang-website-expq.vercel.app/](https://klang-website-expq.vercel.app/)  
 Target Support Response Time: **2 to 4 business days**  
 

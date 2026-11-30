@@ -24,7 +24,7 @@ window.KLANG_CONFIG = {
   freeSampleLimit: 2500,
 
   // Shown in the footer and FAQ if set.
-  contactEmail: "klang.help@outlook.com",
+  contactEmail: "klang.support@vigamai.com",
 
   // Current release, shown under the download buttons.
   version: "1.0",
